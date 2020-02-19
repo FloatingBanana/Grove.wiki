@@ -35,3 +35,12 @@ function love.update(dt)
     sequence:update(dt)
 end
 ```
+
+# Constructors
+
+`animation.newSequence(sequence, speed, max)`
+Create an animation using a image sequence
+
+`sequence` (table): A table containing a sequence of drawable objects
+
+`speed` (number): The speed of animation. Defaults to 30.
