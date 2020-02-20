@@ -36,11 +36,70 @@ function love.update(dt)
 end
 ```
 
-# Constructors
+# Functions
+## Constructors
 
-`animation.newSequence(sequence, speed, max)`
-Create an animation using a image sequence
+#### animation.newSequence(sequence, speed, range)
+> Create an animation using an image sequence.
 
-`sequence` (table): A table containing a sequence of drawable objects
+`sequence` (table): A table containing a sequence of drawable objects.
 
-`speed` (number): The speed of animation. Defaults to 30.
+`speed` (number): The speed of animation (in FPS). Defaults to 30.
+
+`range` (number): The range of animation. Defaults to #sequence.
+***
+#### animation.newSheet(sheet, width, height, speed, range)
+> Create an animation using a sprite sheet.
+
+`sheet` (texture): A drawable object containing the sprite sheet to be animated.
+
+`width` (number): The width of each sprite.
+
+`height` (number): The height of each sprite.
+
+`speed` (number): The speed of animation (in FPS). Defaults to 30.
+
+`range` (number) : The range of animation. Defaults to imageWidth/width * imageHeight/height.
+
+## General
+These functions works for all animation types. All setters returns itself, so you can chain functions
+
+***
+#### object:update(dt)
+> Updates the animation.
+
+`dt` (number): Delta time.
+***
+#### object:play()
+> Plays the animation. If animation has ended, then it will return to the first frame.
+***
+#### object:pause()
+> Pauses the animation.
+***
+#### object:stop()
+> Pauses the animation and return to the fist frame.
+***
+#### object:setLoop(state)
+> Loops the animation.
+
+`state` (boolean): True if animation can be looped, false otherwise.
+***
+#### object:setRewind(state)
+> Rewind the animation
+
+`state` (boolean): True to rewind animation, false to play normally.
+***
+#### object:setFrame(frame)
+> Jumps animation to a specific frame.
+
+`frame` (number): The frame to jump to.
+***
+#### object:setSpeed(speed)
+> Defines the animation speed (in FPS).
+
+`speed` (number): The speed of animation.
+***
+#### object:setRange(range)
+> Defines the range of animation.
+
+`range` (number): The range of animation.
