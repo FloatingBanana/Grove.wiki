@@ -156,7 +156,7 @@ These functions works only for sheet animation objects. All setters returns itse
 
 ***
 #### object:setSheet(sheet)
-> Changes the sprite sheet to be animated Returns self (table).
+> Changes the sprite sheet to be animated. Returns self (table).
 
 `sheet` (texture): A drawable object containing the sprite sheet to be animated.
 ***
