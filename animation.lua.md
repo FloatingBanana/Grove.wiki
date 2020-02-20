@@ -103,3 +103,5 @@ These functions works for all animation types. All setters returns itself, so yo
 > Defines the range of animation.
 
 `range` (number): The range of animation.
+***
+#### object:isPlaying()
