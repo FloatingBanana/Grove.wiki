@@ -127,7 +127,12 @@ These functions works for all animation types. All setters returns itself, so yo
 #### object:getRange()
 > returns the animation range (number).
 ***
-#### object.OnComplete = 
+#### object.OnComplete = function() end
+> Calls a function when animation ends, even if animation is looping.
+***
+#### object.onFrameChange = function() end
+> Calls a function whem the frame is changed.
+
 ## Sequence animation functions
 These functions works only for sequence animation objects. All setters returns itself, so you can chain functions.
 
