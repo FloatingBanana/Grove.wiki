@@ -126,7 +126,8 @@ These functions works for all animation types. All setters returns itself, so yo
 ***
 #### object:getRange()
 > returns the animation range (number).
-
+***
+#### object.OnComplete = 
 ## Sequence animation functions
 These functions works only for sequence animation objects. All setters returns itself, so you can chain functions.
 
