@@ -131,7 +131,7 @@ These functions works for all animation types. All setters returns itself, so yo
 > Calls a function when animation ends, even if animation is looping.
 ***
 #### object.onFrameChange = function() end
-> Calls a function whem the frame is changed.
+> Calls a function when the frame is changed.
 
 ## Sequence animation functions
 These functions works only for sequence animation objects. All setters returns itself, so you can chain functions.
