@@ -57,7 +57,7 @@ end
 
 `height` (number): The height of each sprite.
 
-`speed` (number): The speed of animation (in FPS). Defaults to 30.
+`speed` (number): The speed of animation in FPS. Defaults to 30.
 
 `range` (number) : The range of animation. Defaults to imageWidth/width * imageHeight/height.
 
