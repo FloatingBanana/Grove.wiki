@@ -36,3 +36,38 @@ function love.draw()
 
     chain.stop()
 end
+```
+
+# Functions
+#### chain.start(...)
+> Start applying shaders.
+
+`...` (shaders): Shaders to be applied.
+***
+#### chain.stop()
+> Stop applying shaders and draw the results to screen or to canvas active before calling chain.start().
+***
+#### chain.append(...)
+> Appends one or more shaders. These will aways be applied before the shaders passed to chain.start().
+
+`...` (shaders): Shaders to be appended.
+***
+#### chain.removeAppended(...)
+> Remove specified appended shaders.
+
+`...` (shaders): Shaders to be removed.
+***
+#### chain.clearAppended()
+> Remove all appended shaders.
+***
+#### chain.resize(width, height)
+> Resize the effective area.
+
+`width` (number): The width of the area. Defaults to love.graphics.getWidth()
+`heigh` (number): The height of the area. Defaults to love.graphics.getHeight()
+***
+#### chain(width, height) or chain.new(width, height)
+> Create another chain instance. All setters returns itself.
+
+`width` (number): The width of the area. Defaults to love.graphics.getWidth()
+`heigh` (number): The height of the area. Defaults to love.graphics.getHeight()
