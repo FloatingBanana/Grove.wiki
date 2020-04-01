@@ -30,4 +30,6 @@ end
 
 # Functions
 
-##
+### order.queque(order, function, ...)
+
+`order` (number): 
