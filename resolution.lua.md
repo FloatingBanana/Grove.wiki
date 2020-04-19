@@ -1,7 +1,7 @@
 # Introduction
 resolution.lua helps you to easily handle your game's resolution. It also handles love.mouse and love.touch events.
 
-# Exaple
+# Example
 ```lua
 local resolution = require "grove.resolution"
 
