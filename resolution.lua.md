@@ -2,7 +2,7 @@
 resolution.lua helps you to easily handle your game's resolution. It also handles love.mouse and love.touch events.
 
 # Exaple
-'''lua
+```lua
 local resolution = require "grove.resolution"
 
 local config = {
@@ -18,4 +18,4 @@ local config = {
 function love.load()
     resolution.init(config)
 end
-'''
+```
