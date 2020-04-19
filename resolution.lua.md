@@ -18,3 +18,4 @@ local config = {
 function love.load()
     resolution.init(config)
 end
+'''
