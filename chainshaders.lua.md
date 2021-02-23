@@ -1,5 +1,5 @@
 # Introduction
-chainshaders.lua lets you use two or more shaders at once.
+chainshaders.lua lets you use two or more shaders at once. Can also be used to apply shaders as post processing effect.
 
 # Example
 ```lua
@@ -45,7 +45,7 @@ end
 `...` (shaders): Shaders to be applied.
 ***
 #### chain.stop()
-> Stop applying shaders and draw the results to screen or to canvas active before calling chain.start().
+> Stop applying shaders and draw the results to screen or active canvas.
 ***
 #### chain.append(...)
 > Appends one or more shaders. These will aways be applied before the shaders passed to chain.start().
@@ -63,11 +63,13 @@ end
 #### chain.resize(width, height)
 > Resize the effective area.
 
-`width` (number): The width of the area. Defaults to love.graphics.getWidth()
-`heigh` (number): The height of the area. Defaults to love.graphics.getHeight()
+`width` (number): The width of the area. Defaults to love.graphics.getWidth().
+
+`heigh` (number): The height of the area. Defaults to love.graphics.getHeight().
 ***
-#### chain(width, height) or chain.new(width, height)
+#### chain(width, height)
 > Create another chain instance. All setters returns itself.
 
-`width` (number): The width of the area. Defaults to love.graphics.getWidth()
-`heigh` (number): The height of the area. Defaults to love.graphics.getHeight()
+`width` (number): The width of the area. Defaults to love.graphics.getWidth().
+
+`heigh` (number): The height of the area. Defaults to love.graphics.getHeight().
