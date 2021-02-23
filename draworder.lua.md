@@ -18,14 +18,14 @@ function love.load()
 end
 
 function love.draw()
-    order.queque(3, "setColor", 1, 0, 0, 1)
-    order.queque(1, "setColor", 0, 1, .5, 1)
-    order.queque(4, "circle", 100, 100, 50, 100)
-    order.queque(2, "rectangle", 50, 50, 100, 100)
-    order.queque(-7, drawImage, 130, 25)
+    order.queue(3, "setColor", 1, 0, 0, 1)
+    order.queue(1, "setColor", 0, 1, .5, 1)
+    order.queue(4, "circle", 100, 100, 50, 100)
+    order.queue(2, "rectangle", 50, 50, 100, 100)
+    order.queue(-7, drawImage, 130, 25)
 
     order.present()
-    --Here will be called all quequed functions in the following order:
+    --Here will be called all queued functions in the following order:
     --drawImage(130, 25)
     --love.graphics.setColor(0, 1, .5, 1)
     --love.graphics.rectangle(50, 50, 100, 100)
@@ -36,34 +36,34 @@ end
 
 # Functions
 
-### order.queque(order, func, ...)
-> Adds a function to the queque stack.
+### order.queue(order, func, ...)
+> Adds a function to the queue stack.
 
 `order` (number): The position in the stack. Accepts any number, even math.huge.
 
-`func` (string or function): The function to be executed. If you give a string then love.graphics[func] will be called.
+`func` (string or function): The function to be executed. If you give a string then `love.graphics[func]` will be called.
 
 `...` (mixed): The arguments to be passed to `func`.
 ***
 ### order.present(sort)
-> Executes all quequed functions in the defined order and clears the stack.
+> Executes all queued functions in the defined order and clears the stack.
 
-`sort` (function): A custom sorting function. If omited, a default one will be used
+`sort` (function): A custom sorting function. If omitted, a default one will be used
 
 Function signature:
 ```lua
 local function sort(a, b)
-    local a_order, b_order = a.order, b.order --The order you passed in the order.queque
-    local a_stack, b_stack = a.stack, b.stack --The order that function was quequed
+    local a_order, b_order = a.order, b.order --The order you passed in the order.queue
+    local a_stack, b_stack = a.stack, b.stack --The order that function was queued
 
     --write your sorting function here
 end
 ```
 ***
-### order.clearQueque()
-> Clears all quequed functions
+### order.clearQueue()
+> Clears all queued functions
 ***
 ### order.clearCache()
 > Clears all cached tables.
 
-Note: draworder.lua stores all quequed functions and arguments in tables. These tables are created when calling `order.queque`. To avoid creating a lot of tables in every update, some tables are cached to be reused later.
+Note: draworder.lua stores all queued functions and arguments in tables. These tables are created when calling `order.queue`. To avoid creating a lot of tables in every update, some tables are cached to be reused later.
