@@ -18,21 +18,21 @@ function love.load()
     chain.append(crt)
 
     --Creating other instances
-    otherChain = chain.new(love.graphics.getDimensions())
+    otherChain = chain(love.graphics.getDimensions())
 
     image = love.graphics.newImage("image.png")
 end
 
 function love.draw()
     chain.start(dessaturate)
-    love.graphics.setColor(1,0,0)
-    love.graphics.circle("fill", 100, 100, 50, 5) -- Draws a pentagon
+      love.graphics.setColor(1,0,0)
+      love.graphics.circle("fill", 100, 100, 50, 5)
 
-    --Nested chain
-    otherChain:start(boxblur, filmgrain)
-    love.graphics.setColor(1,1,1)
-    love.graphics.draw(image, 200, 100)
-    otherChain:stop()
+      --Nested chain
+      otherChain:start(boxblur, filmgrain)
+        love.graphics.setColor(1,1,1)
+        love.graphics.draw(image, 200, 100)
+      otherChain:stop()
 
     chain.stop()
 end
