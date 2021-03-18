@@ -229,28 +229,28 @@ local darkGreen = Color.DARK_GREEN
 
 Here's a list of all predefined colors available:
 
-| Color                                             | HEX       |
-| :-----------------------------------------------: | :-------: |
-| <span style = "color: #000000;">BLACK      </span>| #FF000000 |
-| <span style = "color: #FFFFFF;">WHITE      </span>| #FFFFFFFF |
-| <span style = "color: #FF0000;">RED        </span>| #FFFF0000 |
-| <span style = "color: #00FF00;">GREEN      </span>| #FF00FF00 |
-| <span style = "color: #0000FF;">BLUE       </span>| #FF0000FF |
-| <span style = "color: #FFFF00;">YELLOW     </span>| #FFFFFF00 |
-| <span style = "color: #808080;">GRAY       </span>| #FF808080 |
-| <span style = "color: #00FFFF;">CYAN       </span>| #FF00FFFF |
-| <span style = "color: #FF00FF;">MAGENTA    </span>| #FFFF00FF |
-| <span style = "color: #00FFFF;">AQUA       </span>| #FF00FFFF |
-| <span style = "color: #A52A2A;">BROWN      </span>| #FFA52A2A |
-| <span style = "color: #FFC0CB;">PINK       </span>| #FFFFC0CB |
-| <span style = "color: #FF7F50;">CORAL      </span>| #FFFF7F50 |
-| <span style = "color: #DC143C;">CRIMSON    </span>| #FFDC143C |
-| <span style = "color: #00008B;">DARK_BLUE  </span>| #FF00008B |
-| <span style = "color: #008B8B;">DARK_CYAN  </span>| #FF008B8B |
-| <span style = "color: #A9A9A9;">DARK_GRAY  </span>| #FFA9A9A9 |
-| <span style = "color: #006400;">DARK_GREEN </span>| #FF006400 |
-| <span style = "color: #8B0000;">DARK_RED   </span>| #FF8B0000 |
-| <span style = "color: #FFD700;">GOLD       </span>| #FFFFD700 |
-| <span style = "color: #FFFFF0;">IVORY      </span>| #FFFFFFF0 |
-| <span style = "color: #00FF00;">LIME       </span>| #FF00FF00 |
-| <span style = "color: #800080;">PURPLE     </span>| #FF800080 |
+| Color      | HEX       |
+| :--------: | :-------: |
+| BLACK      | #FF000000 |
+| WHITE      | #FFFFFFFF |
+| RED        | #FFFF0000 |
+| GREEN      | #FF00FF00 |
+| BLUE       | #FF0000FF |
+| YELLOW     | #FFFFFF00 |
+| GRAY       | #FF808080 |
+| CYAN       | #FF00FFFF |
+| MAGENTA    | #FFFF00FF |
+| AQUA       | #FF00FFFF |
+| BROWN      | #FFA52A2A |
+| PINK       | #FFFFC0CB |
+| CORAL      | #FFFF7F50 |
+| CRIMSON    | #FFDC143C |
+| DARK_BLUE  | #FF00008B |
+| DARK_CYAN  | #FF008B8B |
+| DARK_GRAY  | #FFA9A9A9 |
+| DARK_GREEN | #FF006400 |
+| DARK_RED   | #FF8B0000 |
+| GOLD       | #FFFFD700 |
+| IVORY      | #FFFFFFF0 |
+| LIME       | #FF00FF00 |
+| PURPLE     | #FF800080 |
