@@ -5,16 +5,12 @@ draworder.lua allows you to call functions (usually love.graphics functions) in 
 ```lua
 local order = require "grove.draworder"
 
-local image = nil
+local image = love.graphics.newImage("image.png")
 
 local function drawImage(x, y)
     love.graphics.setBlendMode("subtract")
     love.graphics.draw(image, x, y)
     love.graphics.setBlendMode("alpha")
-end
-
-function love.load()
-    image = love.graphics.newImage("image.png")
 end
 
 function love.draw()
@@ -39,16 +35,19 @@ end
 ### order.queue(order, func, ...)
 > Adds a function to the queue stack.
 
-`order` (number): The position in the stack. Accepts any number, even math.huge.
+`order` (number): The position in the stack. Accepts any number, even `math.huge`.
 
 `func` (string or function): The function to be executed. If you give a string then `love.graphics[func]` will be called.
 
 `...` (mixed): The arguments to be passed to `func`.
 ***
-### order.present(sort)
+### order.present()
 > Executes all queued functions in the defined order and clears the stack.
+***
+### order.setSortingFunction(func)
+> Defines a custom sorting function that will affect the order the queued functions will be executed.
 
-`sort` (function): A custom sorting function. If omitted, a default one will be used
+`func` (function): A custom sorting function. If omitted, a default one will be used
 
 Function signature:
 ```lua
@@ -67,3 +66,6 @@ end
 > Clears all cached tables.
 
 Note: draworder.lua stores all queued functions and arguments in tables. These tables are created when calling `order.queue`. To avoid creating a lot of tables in every update, some tables are cached to be reused later.
+***
+### order()
+> Creates a new order instance. Remember to call the functions with the `:` operator. Ex: `instance:present()`
