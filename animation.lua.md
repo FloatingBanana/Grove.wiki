@@ -31,7 +31,7 @@ end
 # Functions
 ## Constructors
 
-#### animation.newAnimation(imageList, speed, range)
+### animation.newAnimation(imageList, speed, range)
 > Create an animation using an image sequence. Returns a sequence animation object.
 
 `imageList` (table): A table containing a sequence of drawable objects.
