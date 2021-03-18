@@ -5,7 +5,8 @@ chainshaders.lua lets you use two or more shaders at once. Can also be used to a
 ```lua
 chain = require "grove.chainshaders"
 
-image = nil
+otherChain = nil
+image = love.graphics.newImage("image.png")
 
 --Shaders
 ctr = love.graphics.newShader("shaders/ctr.shader")
@@ -14,13 +15,10 @@ boxblur = love.graphics.newShader("shaders/boxblur.shader")
 filmgrain = love.graphics.newShader("shaders/filmgrain.shader")
 
 function love.load()
-    chain.resize(love.graphics.getDimensions())
     chain.append(crt)
 
     --Creating other instances
-    otherChain = chain(love.graphics.getDimensions())
-
-    image = love.graphics.newImage("image.png")
+    otherChain = chain()
 end
 
 function love.draw()
@@ -45,7 +43,7 @@ end
 `...` (shaders): Shaders to be applied.
 ***
 #### chain.stop()
-> Stop applying shaders and draw the results to screen or active canvas.
+> Stop applying shaders and draw the results to screen.
 ***
 #### chain.append(...)
 > Appends one or more shaders. These will aways be applied before the shaders passed to chain.start().
@@ -68,7 +66,7 @@ end
 `heigh` (number): The height of the area. Defaults to love.graphics.getHeight().
 ***
 #### chain(width, height)
-> Create another chain instance. All setters returns itself.
+> Create another chain instance. Remember to call the functions with the `:` operator. Ex: `instance:start()`.
 
 `width` (number): The width of the area. Defaults to love.graphics.getWidth().
 
