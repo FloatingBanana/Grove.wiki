@@ -6,6 +6,8 @@
 
 > [[chainshaders.lua]]
 
+> [[color.lua]]
+
 > [[draworder.lua]]
 
 > [[resolution.lua]]
