@@ -38,7 +38,7 @@ end
 
 `speed` (number): The speed of animation in FPS. Defaults to 30.
 
-`range` (number): The range of animation. Defaults to `#sequence`.
+`range` (number): The range of animation. Defaults to `#imageList`.
 ***
 
 ## General
