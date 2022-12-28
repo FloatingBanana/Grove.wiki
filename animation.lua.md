@@ -3,7 +3,7 @@
 
 # Example
 ```lua
-animation = require "grove.animation"
+local Animation = require "grove.animation"
 
 local sequence = nil
 
@@ -13,7 +13,7 @@ function love.load()
         imageList[i] = love.graphics.newImage("images/image"..i..".png")
     end
 
-    sequence = animation.newAnimation(imageList, 20, 20)
+    sequence = Animation(imageList, 20, 20)
 
     --Play animation
     sequence:setLoop(true):play() --You can chain functions
